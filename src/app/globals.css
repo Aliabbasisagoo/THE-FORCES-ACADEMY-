@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 135 9% 10%;
+    --foreground: 0 0% 98%;
+    --card: 135 9% 12%;
+    --card-foreground: 0 0% 98%;
+    --popover: 135 9% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 141 50% 30%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 135 9% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 135 9% 20%;
+    --muted-foreground: 0 0% 70%;
+    --accent: 42 82% 54%;
+    --accent-foreground: 135 9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 135 9% 20%;
+    --input: 135 9% 20%;
+    --ring: 42 82% 54%;
+    --radius: 0.75rem;
+    --chart-1: 141 50% 30%;
+    --chart-2: 42 82% 54%;
+    --chart-3: 0 0% 100%;
+    --chart-4: 135 9% 30%;
+    --chart-5: 42 82% 70%;
+  }
+
+  .dark {
+    --background: 135 9% 10%;
+    --foreground: 0 0% 98%;
+    --card: 135 9% 12%;
+    --card-foreground: 0 0% 98%;
+    --popover: 135 9% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 141 50% 30%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 135 9% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 135 9% 20%;
+    --muted-foreground: 0 0% 70%;
+    --accent: 42 82% 54%;
+    --accent-foreground: 135 9% 10%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 135 9% 20%;
+    --input: 135 9% 20%;
+    --ring: 42 82% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground selection:bg-accent selection:text-accent-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+.glass-morphism {
+  @apply bg-background/80 backdrop-blur-md border border-white/10;
+}
+
+.gold-gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-accent to-[#F0D07C];
+}
+
+.military-grid {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}

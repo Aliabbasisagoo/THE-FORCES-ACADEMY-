@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Military academy training background",
+      "imageUrl": "https://picsum.photos/seed/force-1/1920/1080",
+      "imageHint": "military training"
+    },
+    {
+      "id": "about-academy",
+      "description": "Academy building and cadets",
+      "imageUrl": "https://picsum.photos/seed/force-2/800/600",
+      "imageHint": "military academy"
+    },
+    {
+      "id": "issb-course",
+      "description": "ISSB preparation session",
+      "imageUrl": "https://picsum.photos/seed/force-3/400/300",
+      "imageHint": "leadership training"
+    },
+    {
+      "id": "pma-course",
+      "description": "PMA long course training",
+      "imageUrl": "https://picsum.photos/seed/force-4/400/300",
+      "imageHint": "army soldier"
+    },
+    {
+      "id": "navy-course",
+      "description": "Pakistan Navy preparation",
+      "imageUrl": "https://picsum.photos/seed/force-5/400/300",
+      "imageHint": "navy officer"
+    },
+    {
+      "id": "paf-course",
+      "description": "PAF pilot training",
+      "imageUrl": "https://picsum.photos/seed/force-6/400/300",
+      "imageHint": "air force"
+    },
+    {
+      "id": "facility-classroom",
+      "description": "Smart classroom setup",
+      "imageUrl": "https://picsum.photos/seed/force-7/600/400",
+      "imageHint": "smart classroom"
+    },
+    {
+      "id": "facility-ground",
+      "description": "Outdoor training area",
+      "imageUrl": "https://picsum.photos/seed/force-8/600/400",
+      "imageHint": "training ground"
+    },
+    {
+      "id": "student-1",
+      "description": "Successful cadet profile",
+      "imageUrl": "https://picsum.photos/seed/force-9/100/100",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "student-2",
+      "description": "Successful student profile",
+      "imageUrl": "https://picsum.photos/seed/force-10/100/100",
+      "imageHint": "army cadet"
+    }
+  ]
+}
